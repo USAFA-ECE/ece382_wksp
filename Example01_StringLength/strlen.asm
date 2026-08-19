@@ -67,7 +67,7 @@ main:  .asmfunc                 ; begin assembly main function
         LDR     R0, StrAddr     ; RO is the address of str, i.e., a pointer.
 Loop    LDRB    R1, [R0], #1    ; A byte of string is loaded onto R1, and increment R0.
         CMP     R1, #0          ; Compare R1 with 0.
-        BEQ     Done            ; if R0 == 0 (Null), go to Done
+        BEQ     Done            ; if R1 == 0 (Null), go to Done
         ADD     R2, #1          ; R2 <= R2 + 1
         B       Loop            ; Go to Loop
 
