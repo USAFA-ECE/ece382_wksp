@@ -70,7 +70,7 @@ policies, either expressed or implied, of the FreeBSD Project.
  * @details   Initialize EUSCI_A0 for UART operation
  * @details   custom baud rate (assuming 12 MHz SMCLK clock),
  * @details   8 bit word length, no parity bits, one stop bit
- * @param  baudrate is the baudrate of UART2.
+ * @param  baudrate is the baudrate of UART0.
  * @return none
  * @note   assumes 48 MHz bus and 12 MHz SMCLK
  * @brief  Initialize EUSCI A0
